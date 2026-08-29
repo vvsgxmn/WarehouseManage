@@ -1,28 +1,49 @@
+## 接毕业设计和论文
+
+### 作者微信：vvsgxmn  (支持修改、 部署调试、 支持代做毕设)
+
+### 接网站建设、小程序
+
+### 选题+开题报告+任务书+程序定制+安装调试+论文+答辩ppt 都可以做
+
+### 购买地址：[https://www.vvxx.love](https://www.vvxx.love)（vv毕设网）
+
+### 支持 **一键生成 UML 图**：上传项目压缩包即可自动产出功能模块图、用例图、流程图、E-R 图、时序图等全套毕设图表。
+
+### 提供 **免费配套软件下载 + 安装说明 + 部署教程**
+
+![vv毕设网 - 一键画图](https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/uml-draw.png)
+
+<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/image-20260825133349317.png" alt="image-20260825133349317" />
+
+⚠️ Bug添加微信**免费修复**，免费修复。其他平台的私信一律不管（微信方便发送文件）
+
+---
+
 # 基于SpringBoot+Vue的仓储WMS管理系统
 
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white) ![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white) ![Vue](https://img.shields.io/badge/-Vue-4FC08D?style=flat-square&logo=vue.js&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white) ![Vue3](https://img.shields.io/badge/-Vue3-grey?style=flat-square) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MyBatis](https://img.shields.io/badge/-MyBatis-000000?style=flat-square&logo=mybatis&logoColor=white) 
 
 ## 项目介绍
 
-仓库管理系统 面向采购与仓储协同的 WMS 平台，覆盖采购申请、入库上架、出库拣货、移库盘点与安全库存预警。
-
-**适合毕设，课设，学习使用！**
+WarehouseManage 是一款面向采购与仓储协同的 WMS 平台，覆盖采购申请、入库上架、出库拣货、移库盘点与安全库存预警等核心能力。
 
 ## 主要功能模块
 
-- **采购入库与退货申请**
-- **入库上架与出库拣货**
-- **移库调拨与库存盘点**
-- **仓库库位与商品档案**
-- **单据审核与库存预警**
-- **仓储作业大屏看板**
+- **用户认证模块**：支持管理员、采购员、仓管员三类角色登录与权限隔离
+- **采购管理模块**：采购入库申请、采购退货申请与审核进度跟进
+- **仓储作业模块**：入库收货上架、出库拣货确认、移库调拨与库存盘点
+- **主数据管理模块**：仓库库位、商品分类档案、往来单位与供应商商品
+- **库存预警模块**：安全库存监控与低库存提醒
+- **运营看板模块**：仓储大屏、单据审核与 ECharts 数据可视化
 
 ## 技术架构
 
-- 后端：Spring Boot + MyBatis-Plus + JWT
-- 前端：Vue 3 + Vite + Element Plus + Pinia
-- 数据库：MySQL 8.x
+- **后端**：Spring Boot 2.6.13 + MyBatis-Plus 3.5.3 + JWT + Lombok
+- **前端**：Vue 3.4 + TypeScript + Vue Router + Pinia + Element Plus + Vite 5 + ECharts
+- **数据库**：MySQL 8.0
 
+<!-- screenshots-start -->
 ## 系统截图
 
 <img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/warehousemanage/UML%E5%9B%BE%E5%88%97%E8%A1%A8.png" alt="UML图列表" width="600" />
@@ -50,21 +71,3 @@
 <img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/AutoUpload/screenshots/warehousemanage/%E9%87%87%E8%B4%AD%E5%B7%A5%E4%BD%9C%E5%8F%B0.png" alt="采购工作台" width="600" />
 
 <!-- screenshots-end -->
-
----
-
-**软件版本：** JDK 8.0 | MySQL 8 | Vue 3 | Node 20.19.0 | Navicat 16
-
-**需要软件和PPT + 微信：vvsgxmn**
-二维码：
-
-<div align="left">
-<img src="https://fanhua-yingcai.oss-cn-shanghai.aliyuncs.com/753b7d4a2ede90f531338ee5549c2695.jpg" alt="二维码" width="300" />
-</div>
-
-1. 免费赠送以上所有软件都有，包括IDEA、WebStorm的压缩包和破解文件
-2. 帮忙好评或者star截图发我，免费赠送PPT+答辩问答20题！！！谢谢谢谢老板！！！
-
-⚠️ Bug添加微信**免费修复**，免费修复。其他平台的私信一律不管（微信方便发送文件）
-
-承接商业项目、课设、毕设和论文，包括但不限于Web、APP、小程序等，课设、毕设提供远程部署和不限次数代码解答！
